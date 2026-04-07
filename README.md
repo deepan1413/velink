@@ -50,6 +50,12 @@ Velink is a college-focused communication and social networking application that
 
 **Deepan**
 Flutter Developer | Frontend Engineer
+
 🌐 https://www.deepan.site
+📞 Phone: +91 9585582166
+💬 WhatsApp: +91 9585582166
+📸 Instagram: https://instagram.com/deepan_wolfie
+💼 LinkedIn: https://www.linkedin.com/in/deepan-l-3aabb425b
 
 ---
+
